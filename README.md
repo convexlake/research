@@ -50,5 +50,10 @@ Research notebooks built on Convex Lake's own historical market data.
   default — and that the trending session explains all venues losing: the model's
   mean-reversion assumption breaks down under sustained directional flow.
 
+- **`glft-perpetuals-example.ipynb`** — Guéant–Lehalle–Fernandez-Tapia (GLFT) market making
+  vs. Avellaneda-Stoikov, backtested on the same real BTCUSDT perpetual order books across
+  Binance, OKX, Hyperliquid and Deribit. Part 1 of the Avellaneda-Stoikov Evolution series:
+  GLFT's fills were cheaper, but it still lost more than Avellaneda-Stoikov on this session.
+
 Data used by these notebooks comes from Convex Lake's own API — see
 [the API docs](https://convexlake.com/docs) for current coverage.
