@@ -55,5 +55,12 @@ Research notebooks built on Convex Lake's own historical market data.
   Binance, OKX, Hyperliquid and Deribit. Part 1 of the Avellaneda-Stoikov Evolution series:
   GLFT's fills were cheaper, but it still lost more than Avellaneda-Stoikov on this session.
 
+- **`cartea-jaimungal-perpetuals-example.ipynb`** — Cartea–Jaimungal market making (a running
+  inventory penalty φ·∫q²dt instead of a utility function and a clock) vs. GLFT and
+  Avellaneda-Stoikov, on the same real BTCUSDT perpetual order books across Binance, OKX,
+  Hyperliquid and Deribit (2026-11-04). Part 2 of the Avellaneda-Stoikov Evolution series:
+  with φ mapped from γ, CJ's quotes come out almost identical to GLFT's, and it lost slightly
+  less than GLFT on every venue while still losing more than Avellaneda-Stoikov.
+
 Data used by these notebooks comes from Convex Lake's own API — see
 [the API docs](https://convexlake.com/docs) for current coverage.
